@@ -1,0 +1,20 @@
+body{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height:100vh;
+    padding:10px;
+    gap:20px;
+}
+.cal{
+    background-color: green;
+    color:white;
+    padding: 5px;
+    border: none;
+}
+.reset{
+    background-color: red;
+    color:white;
+    padding: 5px;
+    border: none;
+}
